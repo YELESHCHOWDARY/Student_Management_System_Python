@@ -160,11 +160,6 @@ Example `students.json`:
 - Pagination for very large datasets
 - Audit trail of edits and deletions
 
-## Author
-
-**Your Name**
-B.Tech - Artificial Intelligence and Data Science
-
 ## License
 
 This project is developed for academic and educational purposes.
